@@ -1,0 +1,208 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --primary-color: #FF69B4; 
+    --secondary-color: #00FFFF; 
+    --accent-color: #ac948c; 
+    --background-color: #F8FAFC; 
+    --text-color: #FFFF00; 
+
+    --font-family-primary: 'Montserrat', sans-serif;
+    --font-family-secondary: 'Raleway', sans-serif;
+}
+
+
+body {
+    margin: 0;
+    font-family: var(--font-family-primary);
+    background-color: var(--background-color); 
+    scroll-behavior: smooth;
+}
+
+header {
+    background-color: var(--background-color); 
+    padding: 5px 30px;
+    border-bottom: 1px solid var(--accent-color);
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+}
+
+header h1 {
+    font-family: var(--font-family-secondary);
+    font-size: 28px;
+    color: var(--accent-color);
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+}
+
+nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: var(--accent-color); 
+    font-size: 18px;
+}
+
+.banner {
+    background-image: linear-gradient(to bottom, rgba(47, 46, 46, 0.9), rgba(47, 46, 46, 0.9)),url('https://images.adsttc.com/media/images/6013/8f05/f91c/8125/1500/02d2/large_jpg/Roby_Salao_Beleza-3774.jpg?1611894525'); 
+    background-size: cover;
+    height: 92vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.banner h3 {
+    color: var(--primary-color); 
+    font-size: 48px;
+    margin-bottom: 0;
+}
+.banner p {
+    color: var(--background-color); 
+    font-size: 20px;
+    max-width: 900px;
+    margin: 10px;
+}
+
+.banner #buttons {
+    display: flex;
+    flex-direction: row;
+    margin: 10px;
+    gap: 20px;
+}
+
+#img-telefone {
+    width: 19px;
+    height: 19px;
+    margin-right: 10px;
+}
+
+.banner #buttons a {
+    color: var(--background-color); 
+    text-decoration: none;
+    display: flex;
+    padding: 10px 30px;
+    border-radius: 2vh;
+    border: solid 2px var(--background-color);
+    transition: 0.7s all ease-in-out;
+}
+.banner #buttons #contact {
+    background-color: rgb(255, 255, 255);
+    color: black;
+}
+
+.banner #buttons a:hover {
+    background-color: var(--background-color); 
+    color: var(--primary-color); 
+}
+
+.services {
+    background-color: var(--background-color);
+    padding: 40px;
+    line-height: 1.1;
+    display: flex;
+    justify-items: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.services h2 {
+    font-size: 32px;
+    color: var(--accent-color); 
+    margin-bottom: 20px;
+}
+
+.services p {
+    font-size: 16px;
+    margin: 3px;
+}
+
+.team {
+    background: linear-gradient(to right, #F0D9D1, #e2ccc4); 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 40px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.team div {
+    text-align: center;
+}
+
+
+.team img {
+    width: 200px;
+    height: 200px;
+    margin-bottom: 10px;
+    border-radius: 50%;
+    border: 4px solid #FFFFFF;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.team p {
+    font-family: "Montserrat", cursive;
+    font-weight: bold;
+    font-size: 20px;
+    color: #FFFFFF;
+}
+
+.contact {
+    background-color: #e0cbc36f; 
+    padding: 40px;
+    color: #AC948C; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contact input, .contact textarea {
+    font-family: 'Montserrat', cursive;
+    font-weight: 400;
+    color: #ac948c1d;
+    text-align: center;
+}
+
+.contact input, .contact textarea {
+    display: block;
+    width: 30%;
+    margin-bottom: 10px;
+    padding: 5px;
+    border-radius: 3vh;
+    border: 2px solid #AC948C;
+    resize: none;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+
+.contact button {
+    background-color: #AC948C; 
+    border-radius: 3vh;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border: 2px solid #FFFFFF;
+    color: #fdf1f1;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-family: "Montserrat", cursive;
+    font-weight: bold;
+}
+
+footer {
+    background: linear-gradient(to bottom, rgba(47, 46, 46, 0.9), rgba(47, 46, 46, 0.9));
+    text-align: center;
+    padding: 20px;
+    font-family: "Montserrat", cursive;
+}
+
+footer a {
+    color: #F8FAFC;
+    text-decoration: none;
+    margin: 0 5px;
+}
